@@ -30,6 +30,6 @@ gestionan los procesos.
 
 ## Archivos del proyecto
 
-- simulador_planificador_SIGET.py → código del simulador
-- informe.docx → documento explicativo
-- video_ejecucion.mp4 → evidencia de ejecución
+- simulador_planificado.py → código del simulador
+- SIMULADOR DE PLANIFICACIÓN DE PROCESOS PARA SIGET.pdf → documento explicativo
+- simulador_planificador.py - Sistemas OP.mp4 → evidencia de ejecución
